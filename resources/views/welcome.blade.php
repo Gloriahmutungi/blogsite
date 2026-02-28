@@ -122,6 +122,9 @@
         .img-preview { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; display: none; }
         .img-preview.show { display: block; }
 
+        /* SweetAlert2 must appear above admin panel */
+        .swal2-container { z-index: 20000 !important; }
+
         /* Admin Dashboard Panel */
         .admin-panel { position: fixed; top: 0; right: -520px; width: 500px; max-width: 92vw; height: 100vh; background: #fff; z-index: 10000; box-shadow: -8px 0 40px rgba(0,0,0,0.15); transition: right 0.4s cubic-bezier(0.22,1,0.36,1); overflow-y: auto; }
         .admin-panel.open { right: 0; }
